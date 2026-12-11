@@ -16,6 +16,8 @@ Les réponses sont utilisées uniquement pour préparer le module. Ne mettez pas
 - Année : [X] M1 &nbsp;&nbsp; [ ] M2
 - Groupe de TD (si connu) :
 
+Présent au cours le 11/12/2026 à 14 h.
+
 ## 2. Parcours
 
 - Diplôme d'entrée (licence, BUT, école, autre) et année d'obtention : Licence informatique, 2026
